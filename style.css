@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-image: url(Rectangle\ 2\ \(1\).png);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+}
+#l{
+     background-image: url(Rectangle\ 1.png);
+     background-size: contain;
+     background-repeat: no-repeat;
+     margin-left: 10px;
+     margin-top: 10px;
+     width: 680px;
+     height: 600px;
+     
+}
+#polan{
+    width: 25vw;
+}
+#a{
+    display: flex;
+justify-content: space-between;
+    background-color: orange;
+    border: none;
+    border-radius: 20px;
+    height: 85vh;
+    width: 76vw;
+    margin-left: 25px;
+    margin-top: 30px;
+}
+#furniture{
+     font-family: "Sansita Swashed", system-ui;
+     color: orange;
+     
+}
+#modern{
+    font-family: "Raleway", sans-serif;
+}
+button{
+    background-color: orange;
+    color: black;
+    border: none;
+border-radius: 10px;
+font-size: larger;
+margin-top: 60px;
+}
+#www{
+    margin-top: 60px;
+
+}
+.s{
+    
+}
+i{
+    
+}
+#aaaa{
+    margin-left:20px ;
+    margin-top: 50px;
+}
+#xa{
+    border-radius: 50px;
+    background-color: white;
+    width: 5vw;
+    height: 10vh;
+    
+}
+#xa::after{
+    content: "40%";
+    margin: 25px;
+    font-size: larger;
+}
+button:hover{
+    cursor: pointer;
+background-color: blue;
+}
